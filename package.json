@@ -1,0 +1,31 @@
+{
+  "name": "@maw/learn",
+  "version": "0.1.0",
+  "description": "maw learn plugin — explore codebases with parallel AI agents. Migrated from Oracle /learn skill.",
+  "license": "BUSL-1.1",
+  "author": "mawjs-oracle",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/types.ts",
+  "files": [
+    "src",
+    "plugin.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "bun test"
+  },
+  "peerDependencies": {
+    "@maw/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Soul-Brews-Studio/maw-learn.git"
+  },
+  "keywords": ["maw", "maw-plugin", "learn", "codebase-exploration", "oracle", "haiku-agents"]
+}

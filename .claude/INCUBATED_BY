@@ -1,0 +1,11 @@
+oracle: mawjs-oracle
+node: (bud of neo, 2026-04-07)
+incubated_on: 2026-04-18
+purpose: Migrate the Oracle /learn skill to a maw plugin — parallel Haiku agents
+         exploring a codebase and writing organized docs to
+         $MAW_VAULT_ROOT/learn/<owner>/<repo>/.
+source_of_truth: ~/.claude/skills/learn/SKILL.md
+tracking_issue: https://github.com/Soul-Brews-Studio/maw-js/issues/520
+scaffolded_by: learn-builder (team: workflow-plugins)
+notes: Scaffold only — stub handler returns "learn not-yet-implemented".
+       Real parallel-agent logic lands in follow-up PRs.

@@ -1,0 +1,30 @@
+{
+  "name": "learn",
+  "version": "0.1.0",
+  "weight": 50,
+  "entry": "./src/index.ts",
+  "sdk": "^1.0.0",
+  "description": "Explore a codebase with parallel Haiku agents → organized docs in $MAW_VAULT_ROOT/learn/<owner>/<repo>/. Migrated from Oracle /learn skill.",
+  "author": "mawjs-oracle",
+  "license": "BUSL-1.1",
+
+  "cli": {
+    "command": "learn",
+    "aliases": [],
+    "help": "maw learn [url-or-slug] [--fast|--deep]  — explore a codebase with parallel AI agents",
+    "flags": {
+      "--fast": "boolean",
+      "--deep": "boolean",
+      "--init": "boolean",
+      "--json": "boolean"
+    }
+  },
+
+  "api": {
+    "path": "/learn",
+    "methods": ["POST"]
+  },
+
+  "hooks": {},
+  "transport": { "peer": true }
+}
